@@ -1,4 +1,4 @@
-# AI-Powered Sign Language Translation Platform 
+# AI-Powered Sign Language Translation Platform
 
 A web based platform that helps bridge the communication gap between sign language users and non signers using Computer Vision, Deep Learning, and Large Language Models (LLMs).
 
